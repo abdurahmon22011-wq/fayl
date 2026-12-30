@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tug'ilgan kun sertifikati</title>
+<link rel="stylesheet" href="./index.css">
+<script src="./index.js" defer></script>
+
+</head>
+<body>
+<div class="sky" id="sky"></div>
+<canvas id="fx"></canvas>
+
+<div id="start">
+  <h1>Sizga Natashadan sovg'a bor!</h1>
+  <div class="env"><span>♥️</span></div>
+  <input id="name" placeholder="Tug'ilgan kun egasining ismi" maxlength="28">
+  <button id="open">Sovg'ani ochish 🎁</button>
+</div>
+
+<div id="main" class="hidden">
+  <div class="frame"><div class="cert">
+    <span class="corner a">✦</span><span class="corner b">✦</span><span class="corner c1">✦</span><span class="corner d">✦</span>
+    <small>★ TABRIK SERTIFIKATI ★</small>
+    <h2>Happy Birthday!</h2>
+    <div id="who"></div>
+    <p class="date">Ushbu muborak tabrik siz uchun<br>30-dekabr kuni tayyorlandi.</p>
+    <p>Sizga mustahkam sog'liq, cheksiz baxt, quvonch va orzularingiz ushalishini tilaymiz. Tug'ilgan kuningiz muborak! 🎉</p>
+    <p class="date">Hurmat bilan, Natashadan 💐</p>
+    <div class="seal">100%<br>BAXT</div>
+  </div></div>
+
+  <div class="cake">
+    <div class="candles"><i class="candle"></i><i class="candle"></i><i class="candle"></i></div>
+    <div class="l1"></div><div class="l2"></div>
+  </div>
+  <div id="msg">Tilak tilang va shamlarni bosib o'chiring 🕯️</div>
+  <div class="btns">
+    <button id="music">Kuy chalish 🎵</button>
+    <button id="wish">Tilak olish 💌</button>
+    <button id="boom">Salyut 🎆</button>
+    <button id="save">Rasm qilib olish 📸</button>
+  </div>
+</div>
+
+<div id="view" class="hidden"><img id="pic" alt="Sertifikat rasmi"><p>Saqlash uchun rasmni bosib turing</p><button id="close">Yopish</button></div>
+<script src="script.js"></script>
+</body>
+</html>
